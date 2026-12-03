@@ -1,119 +1,31 @@
-# Hamid
+# Hi, I'm Hamid 👋
 
-### Systems-Oriented Software Engineer (Go-first)
+**Senior Backend Engineer** · Go, distributed systems, PostgreSQL · security & infrastructure.
+Currently at **Code2b**; previously founding engineer at **Bright Brain AI** and AI product engineer at **Deal.ai**.
 
-I build systems by understanding how they actually execute — CPU scheduling, memory allocation, network flow, and failure behavior.
+I build backends that stay fast and correct under real traffic, and I like understanding the whole path a request takes:
 
-My focus is not just application logic, but the full execution path:
-
-```js
+```
 Request → Kernel → Runtime → Application → Data → Response
 ```
 
-I work primarily with Go for backend systems, designing services that remain stable under real load, not just ideal conditions.
+## Featured work
 
+| Project | What it is |
+|---|---|
+| [**DistSim**](https://github.com/hamidxgh/distsim) | Learn distributed systems by building and breaking real infrastructure: real Linux containers on a visual canvas, 20+ services (PostgreSQL, Redis, Kafka, Nginx), chaos testing. |
+| [**Shopline**](https://github.com/hamidxgh/shopline) | System-design showcase: a Go modular monolith with the full platform around it (edge, data, messaging, search, analytics, identity, chaos, observability). |
+| [**cdrepo**](https://github.com/hamidxgh/cdrepo) | Browse any GitHub repo from your terminal. No cloning, just `cd`. Rust. |
+| [**OurCampusBD**](https://ourcampusbd.com) | Multi-tenant school management SaaS (attendance, fees, exams, finance, parent SMS), live for 22+ institutions. |
 
+## What I work on
 
-## Focus Areas
+- **Go services and APIs**: REST, gRPC, WebSockets; concurrency, back-pressure, retries and timeouts
+- **Data**: PostgreSQL schema design and query tuning, Redis caching, queues and event-driven pipelines
+- **Infrastructure**: AWS, Docker, Kubernetes, Terraform, CI/CD, observability, on-call
+- **Security**: design reviews, threat modelling, OWASP Top 10 and LLM Top 10, secure SDLC
+- **AI systems**: LLM agents, tool calling and MCP servers built into real backends
 
-* Runtime performance and latency reduction
-* Memory usage, allocation patterns, and GC behavior
-* Caching layers and data locality
-* Distributed system failure modes
-* Concurrency and workload distribution
-* Infrastructure-aware application design
-* Observability and production debugging
-* Throughput vs resource utilization trade-offs
+## Find me
 
-
-
-## Systems & Engineering Stack
-
-### Backend (Primary)
-
-* Go services and concurrency model (goroutines, scheduling)
-* API design (REST, gRPC, WebSockets)
-* High-throughput and low-latency service design
-* Event-driven and async architectures
-
-
-
-### Networking
-
-* HTTP lifecycle and connection management
-* Reverse proxy and load balancing
-* Service-to-service communication
-* Backpressure, retries, and timeouts
-
-
-
-### Data Systems
-
-* PostgreSQL query planning, indexing, and optimization
-* Redis caching strategies and eviction policies
-* Connection pooling and latency control
-* Consistency vs performance trade-offs
-
-
-
-### Infrastructure
-
-* Docker containerization
-* Linux-based deployments and process lifecycle
-* Resource constraints (CPU, memory, file descriptors)
-* Scaling strategies and system limits
-
-
-
-### Observability
-
-* Structured logging
-* Metrics and latency analysis
-* Memory and performance profiling
-* Production debugging under load
-
-
-
-### AI Systems
-
-* LLM-based agents and tool calling
-* MCP-style integrations and workflow automation
-* AI systems embedded into backend services
-* Reliability and observability for AI pipelines
-
-
-
-## What I Build
-
-* Distributed systems under real load
-* Backend services with controlled concurrency
-* Multi-service architectures
-* Infrastructure-aware SaaS systems
-* Performance-sensitive APIs
-* Failure simulation and resilience testing environments
-
-
-
-## Current Interests
-
-* Distributed systems behavior under load
-* CPU cache awareness and memory locality
-* Kernel-level data flow (epoll, sockets, buffers)
-* Message queues and async pipelines
-* Failure injection and resilience engineering
-* AI systems integrated with backend infrastructure
-
-
-
-## Portfolio
-
-[https://hamidslab.com](https://hamidslab.com)
-
-
-
-## Contact
-
-Email: [hamidlabshq@gmail.com](mailto:hamidlabshq@gmail.com) </br>
-GitHub: [https://github.com/hamidlabs](https://github.com/hamidlabs) </br>
-LinkedIn: [https://www.linkedin.com/in/hamidlabs](https://www.linkedin.com/in/hamidlabs) </br>
-X: [https://x.com/hamidlabs](https://x.com/hamidlabs)
+[hamidx.tech](https://hamidx.tech) · [LinkedIn](https://www.linkedin.com/in/hamidxli) · [Upwork](https://www.upwork.com/freelancers/~01a26ffca66acc6668) · [X](https://x.com/hamidxtw) · [hamidlabshq@gmail.com](mailto:hamidlabshq@gmail.com)
